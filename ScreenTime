@@ -1,0 +1,30 @@
+# Screen Time App 
+
+
+Features
+
+1. Screen Time Tracking with Emoji Feedback 
+- Tracks daily screen time usage across apps or device categories.
+- Provides emoji-based feedback to reflect usage levels:
+- Displays usage stats in a clean, user-friendly interface with daily/weekly summaries.
+
+2. Simple Focus Timer with Point Rewards 
+- A distraction-free focus timer to help users stay productive.
+- Set custom focus sessions 
+- Earn points for each completed focus session
+- Points accumulate and can be viewed in a user profile or dashboard.
+- Encourages consistent focus with motivational messages upon session completion.
+
+3. Static Achievements List 
+- A predefined list of achievements to motivate users to reach screen time and focus goals.
+- Examples of achievements:
+  - **Digital Minimalist**: Under 2 hours of screen time for 3 consecutive days.
+  - **Focus Master**: Complete 10 focus sessions in a week.
+  - **Early Bird**: Complete a focus session before 8 AM.
+  - **Streak Starter**: Use the app for 7 consecutive days.
+- Achievements are displayed in a dedicated section with icons and descriptions.
+- Currently static (no dynamic unlocking logic implemented).
+
+4. Detox Challenge Button 
+- A button labeled "Detox Challenge" for future expansion.
+- Placeholder for a feature where users can participate in guided screen detox challenges (e.g., 24-hour no-screen challenge, app-specific restrictions).
